@@ -1,16 +1,25 @@
-# expense_manager
+### Expense Manager App
 
-A new Flutter project.
+Build a Flutter expense manager app. <br>
+Track expenses and understand app state clearly.<br>
+This version focuses on core Flutter concepts using setState.<br>
 
-## Getting Started
+### Steps to use the app:
+1. Clone the repository
+2. Run ```flutter pub get```
+3. Run ```flutter run```
+4. Add and view expenses in the app
 
-This project is a starting point for a Flutter application.
+### Important Note:
+This GitHub version uses setState only.<br>
+It does not include local data persistence.<br>
+The Pro version of this app includes Hive storage.<br>
+The Hive-based Pro app is available inside the course resources.<br>
 
-A few resources to get you started if this is your first Flutter project:
+### Build a Real Flutter Expense Manager
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This mini class helps you move from basic state to real apps.<br>
+Learn how to add Hive storage and persist expense data.<br>
+Upgrade to the Pro version for a production-ready experience.<br>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+https://courses.fluttersensei.com/l/flutter-expense-manager
